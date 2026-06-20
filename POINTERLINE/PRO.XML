@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<inventario>
+	<producto>
+		<nombre>MY OTHER PRODUCT</nombre>
+		<id>6765765756765</id>
+		<costo>57</costo>
+		<unidades>16</unidades>
+	</producto>
+	<producto>
+		<nombre>MY PRODUCT</nombre>
+		<id>386458684583</id>
+		<costo>33</costo>
+		<unidades>8</unidades>
+	</producto>
+</inventario>
