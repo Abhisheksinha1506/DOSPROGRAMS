@@ -1,5 +1,8 @@
 # DOS PROGRAMS
 
+
+![DOSPROGRAMS Architecture](docs/architecture.svg)
+
 ## Overview
 
 This repository contains a collection of small DOS‑based demo programs written in **C** and targeted at 16‑bit environments (Turbo C / Watcom). Each demo is a self‑contained executable that uses a shared runtime library (`leaf.c`/`leaf.h`) to interact with BIOS services for video, mouse, and file I/O.
