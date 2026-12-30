@@ -1,28 +1,6 @@
 # DOS C Demo Programs
 
-![dos-c-demo-programs Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (C/Assembly)"]
-        UI["main.c, leaf.c"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["POINTERLINE, fviewr, helloworld"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No automated test suite detected"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of dos-c-demo-programs](docs/folder-map.svg)
 
 ## Overview
 
