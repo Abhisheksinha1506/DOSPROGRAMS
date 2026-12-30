@@ -1,6 +1,6 @@
-# DOS PROGRAMS
+# DOS C Demo Programs
 
-![DOSPROGRAMS Architecture](docs/architecture.svg)
+![dos-c-demo-programs Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
